@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    min-width: 100vw; 
+    min-height: 100vh;
+
+    display: flex; 
+    justify-content: center; 
+    
+    background-color: #898484;
+    background-image: url('/photos/trees.gif');
+    background-repeat: repeat;
+
+}
+
+.box {
+    background: rgb(247, 247, 247);
+    padding: 30px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    max-width: 600px;
+    min-width: 50vw;
+    text-align: left;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.centering {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+}
+
+
+
+.grid-flex-box {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.grid-item {
+    max-width: 200px;
+}
+
+.grid-item:hover {
+    max-width: 220px;
+}
+
+
+/* Special considerations for Phones */
+@media screen and (max-width: 768px) {
+    .box {
+        margin-top: 0px;
+        margin-bottom: 0px;
+        padding: 0px;
+        min-width: 100vw;
+        max-width: 100vw;
+
+    }
+    .header, .main {
+        padding-left: 1em;
+        padding-right: 1em;
+    }
+
+}
+

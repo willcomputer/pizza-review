@@ -1,0 +1,12 @@
+{
+    "items": [
+        {
+            "title": "Jack's Pepperoni",
+            "key": "jacks-pepperoni"
+        },
+        {
+           "title": "Jack's Pepperoni and Sausage",
+            "key": "jacks-pepperoni-and-sausage" 
+        }
+    ]
+}
