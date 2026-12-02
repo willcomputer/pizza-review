@@ -88,16 +88,27 @@ function renderReview(review) {
     const reviewTitle = document.createElement('h1');
     reviewTitle.innerText = review.pizza;
 
-    const reviewBody = document.createElement('p');
-    reviewBody.innerText = review.review;
+    const reviewBodyContainer = document.createElement('p');
+    for (let i = 0; i < review.review.length ; i++) {
+        const reviewBody = document.createElement('p');
+        reviewBody.innerText = review.review[i];
+        reviewBodyContainer.appendChild(reviewBody);
+    }
+    
 
     const reviewScore = document.createElement('p');
     reviewScore.innerText = "Score: " + review.score + "/10";
 
+    const pizzaPrice = document.createElement('p');
+    pizzaPrice.innerText = "Price: " + review.price;
+
+
     reviewContainer.appendChild(backButton);
     reviewContainer.appendChild(reviewTitle);
-    reviewContainer.appendChild(reviewBody);
+    reviewContainer.appendChild(reviewBodyContainer);
+    reviewContainer.appendChild(pizzaPrice);
     reviewContainer.appendChild(reviewScore);
+
 
     const container = document.getElementById('root');
     container.innerHTML = '';

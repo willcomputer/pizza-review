@@ -1,20 +1,28 @@
 {
     "jacks-pepperoni": {
-        "pizza": "Jack's Pepperoni",
+        "pizza": "Jack's Original Thin Pepperoni",
+        "price": "$3.99",
         "date-eaten": "12/01/2026",
         "score": "--",
-        "review": "Review coming soon..."
+        "review": ["Review coming soon...", "Very soon..."]
     },
     "jacks-pepperoni-and-sausage": {
-        "pizza": "Jack's Pepperoni and Sausage",
+        "pizza": "Jack's Original Thin Sausage and Pepperoni",
+        "price": "$3.99",
         "date-eaten": "12/01/2026",
-        "score": "--",
-        "review": "Review coming soon..."
+        "score": "10",
+        "review": ["What can I really say about this pizza? I’ve been eating the Jack’s Thin Sausage and Pepperoni pizza for as far back as I can remember. I’d gamble that it was the first thing I learned to cook on my own. This pizza is like a childhood friend to me!", 
+                   "Emotions aside, let’s get into this. Upon unwrapping it, it’s pretty underwhelming. Usually, all the sausages are grouped together in one or two spots. There might be five, maybe six pepperonis in total, and if you’re really unlucky, you’ll find a blank spot with no sauce.",
+                   "Being a thin-crust pizza with not much going on up top, it cooks pretty quickly and evenly in my pizza oven. For me, once the cheese is golden, the crust has reached the perfect amount of crispiness.",
+                   "The flavors of the pizza are pretty mellow. There isn’t really much going on with it. But flavor isn’t really the target here, is it? This thing is 1,050 calories and $4. That’s a damn good deal! This thing is the ultimate struggle meal, whether you’re broke, lazy, or both! For that reason, I always keep a couple of these stocked in my freezer.",
+                   "Would I recommend this pizza? Probably not, but I’m gonna eat these pieces of shit for the rest of my life."
+                ]
     },
     "screaming-sicilian-mother-of-meat": {
         "pizza": "Screaming Sicilian Mother of Meat",
+        "price": "$10.79",
         "date-eaten": "TBD",
         "score": "--",
-        "review": "Not yet eaten..."
+        "review": ["Not yet eaten..."]
     }
 }
