@@ -1,15 +1,7 @@
 {
-    "jacks-pepperoni": {
-        "pizza": "Jack's Original Thin Pepperoni",
-        "price": "$3.99",
-        "date-eaten": "12/01/2026",
-        "score": "--",
-        "review": ["Review coming soon...", "Very soon..."]
-    },
     "jacks-pepperoni-and-sausage": {
         "pizza": "Jack's Original Thin Sausage and Pepperoni",
         "price": "$3.99",
-        "date-eaten": "12/01/2026",
         "score": "10",
         "review": ["What can I really say about this pizza? I’ve been eating the Jack’s Thin Sausage and Pepperoni pizza for as far back as I can remember. I’d gamble that it was the first thing I learned to cook on my own. This pizza is like a childhood friend to me!", 
                    "Emotions aside, let’s get into this. Upon unwrapping it, it’s pretty underwhelming. Usually, all the sausages are grouped together in one or two spots. There might be five, maybe six pepperonis in total, and if you’re really unlucky, you’ll find a blank spot with no sauce.",
@@ -18,11 +10,22 @@
                    "Would I recommend this pizza? Probably not, but I’m gonna eat these pieces of shit for the rest of my life."
                 ]
     },
+    "jacks-pepperoni": {
+        "pizza": "Jack's Original Thin Pepperoni",
+        "price": "$3.99",
+        "score": "7",
+        "review": ["The Jack’s Thin Pepperoni is my secondary choice if I need to restock and the Sausage and Pepperoni is out of stock, as it’s a very similar pizza.", 
+                   "For toppings, the amount of pepperoni on this pizza is surprisingly great! I’ve gotten this pizza a lot, and almost every time, they cover the entire pie, which is fantastic to me! However, it still falls victim to one of the issues with Jack’s Thin pizzas, where there’s a blank spot near the crust with no sauce. It doesn’t happen too often, but it is annoying when it does.",
+                   "One of the things I love about thin crust pizzas is that they cook quickly and evenly. For me, once the cheese is golden, the crust has reached the perfect amount of crispiness.",
+                   "However, after the pizza is cooked, you’ll notice that the large amount of pepperoni does come at a price. I’m not sure if it’s due to lower-quality pepperoni or what, but this pizza gets super oily. Most times, I eat it as is, but sometimes I’ll dab it with a paper towel to soak up the oil.",
+                   "Despite this caveat, the pepperoni carries tons of flavor, and this pizza is pretty tasty for the price range it finds itself in. There’s a great balance between crust, cheese, sauce, and pepperoni that I think a lot of more expensive pizzas miss.",
+                   "This is a great daily driver pizza. It’s not going to impress anyone, but it’s not gonna let you down."
+                  ]
+    },
     "screaming-sicilian-mother-of-meat": {
         "pizza": "Screaming Sicilian Mother of Meat",
         "price": "$10.79",
-        "date-eaten": "TBD",
         "score": "--",
-        "review": ["Not yet eaten..."]
+        "review": ["Not yet eaten... Coming soon!"]
     }
 }
