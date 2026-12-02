@@ -44,7 +44,7 @@ body {
 }
 
 .grid-item:hover {
-    max-width: 220px;
+    transform: scale(1.1);
 }
 
 

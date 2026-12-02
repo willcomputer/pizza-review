@@ -1,12 +1,20 @@
 {
-    "jack-pepperoni": {
+    "jacks-pepperoni": {
+        "pizza": "Jack's Pepperoni",
         "date-eaten": "12/01/2026",
         "score": "10",
         "review": "blah blah blah"
     },
-    "jack-pepperoni-and-sausage": {
+    "jacks-pepperoni-and-sausage": {
+        "pizza": "Jack's Pepperoni and Sausage",
         "date-eaten": "12/01/2026",
         "score": "7",
         "review": "blah blah blah blah blah blah blah"
+    },
+    "screaming-sicilian-mother-of-meat": {
+        "pizza": "Screaming Sicilian Mother of Meat",
+        "date-eaten": "12/01/2026",
+        "score": "7",
+        "review": "Not yet eaten..."
     }
 }
