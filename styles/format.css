@@ -7,13 +7,13 @@ body {
     justify-content: center; 
     
     background-color: #898484;
-    background-image: url('/photos/trees.gif');
+    background-image: url('/styles/bricks.gif');
     background-repeat: repeat;
 
 }
 
 .box {
-    background: rgb(247, 247, 247);
+    background: rgb(190, 190, 190);
     padding: 30px;
     margin-top: 10px;
     margin-bottom: 10px;

@@ -34,7 +34,7 @@ async function buildGrid() {
     gridContainer.className = "grid-flex-box centering";
 
     for (let i = 0 ; i < data.length ; i++) {
-        gridContainer.appendChild(createGridHtml('photos/' + data[i].key + '.jpg', data[i].key))
+        gridContainer.appendChild(createGridHtml('photos/' + data[i].key + '.jpg', data[i].key));
     }
 
     const container = document.getElementById('root');
@@ -66,8 +66,8 @@ function createGridHtml(link, key) {
 
 
 async function displayReview(key) {
-    let reviews = await loadReviewData()
-    let review = reviews[key]
+    let reviews = await loadReviewData();
+    let review = reviews[key];
 
     if (review == undefined) {
         console.error(`No review found for: ${key}`);
@@ -82,8 +82,8 @@ function renderReview(review) {
     const reviewContainer = document.createElement('div');
 
     const backButton = document.createElement('button');
-    backButton.innerText = "Back"
-    backButton.onclick = () => buildGrid()
+    backButton.innerText = "Back";
+    backButton.onclick = () => buildGrid();
 
     const reviewTitle = document.createElement('h1');
     reviewTitle.innerText = review.pizza;
@@ -91,9 +91,13 @@ function renderReview(review) {
     const reviewBody = document.createElement('p');
     reviewBody.innerText = review.review;
 
+    const reviewScore = document.createElement('p');
+    reviewScore.innerText = "Score: " + review.score + "/10";
+
     reviewContainer.appendChild(backButton);
     reviewContainer.appendChild(reviewTitle);
     reviewContainer.appendChild(reviewBody);
+    reviewContainer.appendChild(reviewScore);
 
     const container = document.getElementById('root');
     container.innerHTML = '';
