@@ -20,12 +20,18 @@
                    "However, after the pizza is cooked, you’ll notice that the large amount of pepperoni does come at a price. I’m not sure if it’s due to lower-quality pepperoni or what, but this pizza gets super oily. Most times, I eat it as is, but sometimes I’ll dab it with a paper towel to soak up the oil.",
                    "Despite this caveat, the pepperoni carries tons of flavor, and this pizza is pretty tasty for the price range it finds itself in. There’s a great balance between crust, cheese, sauce, and pepperoni that I think a lot of more expensive pizzas miss.",
                    "This is a great daily driver pizza. It’s not going to impress anyone, but it’s not gonna let you down."
-                  ]
+                ]
     },
     "screaming-sicilian-mother-of-meat": {
         "pizza": "Screaming Sicilian Mother of Meat",
         "price": "$10.79",
-        "score": "--",
-        "review": ["Not yet eaten... Coming soon!"]
+        "score": "9",
+        "review": ["I won’t lie, I was skeptical of the Screaming Sicilian brand due to the high price of their pizzas. $11 for a frozen pizza? Who are we kidding? I figured I had to buy one and see what all the hype was about.",
+                   "I was happy to see there was a generous amount of toppings on this pizza. Being a meat lovers pizza, it included pepperoni, sausage, ham, and bacon. It was a good ratio of meats, with no single one dominating the others.",
+                   "Cooking this pizza posed a challenge. The box listed a cooking temperature of 425 degrees, which I decided to follow. As I monitored the pizza, the crust reached the perfect level of browning right as the cheese started to melt. This indicated that the temperature was too high for the pie since the crust and the cheese got out of sync. In the future, I would use 375 degrees to give the cheese more time to melt while allowing the crust to get crispy.",
+                   "Despite the cheese not fully cooking, the pizza itself was delicious. The meat flavors all combined wonderfully, and the sauce had a great flavor to it. Thankfully, the sauce ditched the weird sweetness that a lot of frozen pizzas seem to have. Being a pizza expert, I can say the crust was cooked to perfection and remained stable after cutting, acting as the perfect vessel to deliver the stars of the show to my mouth.",
+                   "This pizza was delicious, and I am definitely going to be buying it again (on sale for $7.99). I believe that once the cooking temperature is dialed in, this could be an all-time great!",
+                   "P.S. Screaming Sicilian is from Milwaukee, WI, just like me! Who knew!"
+                ]
     }
 }
