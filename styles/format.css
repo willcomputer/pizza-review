@@ -13,7 +13,7 @@ body {
 }
 
 .box {
-    background: #edd1b0;
+    background: #F8F0E3;
     padding: 30px;
     margin-top: 10px;
     margin-bottom: 10px;
@@ -21,6 +21,7 @@ body {
     min-width: 50vw;
     text-align: left;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-radius: 15pt;
 }
 
 .centering {
@@ -29,6 +30,12 @@ body {
     align-items: center;
 }
 
+.header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: nowrap;
+}
 
 
 .grid-flex-box {
@@ -47,6 +54,9 @@ body {
     transform: scale(1.1);
 }
 
+.header-image {
+    max-width: 100px;
+}
 
 /* Special considerations for Phones */
 @media screen and (max-width: 768px) {

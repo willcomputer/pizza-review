@@ -82,6 +82,7 @@ function renderReview(review) {
     const reviewContainer = document.createElement('div');
 
     const backButton = document.createElement('button');
+    backButton.className = "back-button";
     backButton.innerText = "Back";
     backButton.onclick = () => buildGrid();
 
