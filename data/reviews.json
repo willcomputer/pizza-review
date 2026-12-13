@@ -33,5 +33,17 @@
                    "This pizza was delicious, and I am definitely going to be buying it again (on sale for $7.99). I believe that once the cooking temperature is dialed in, this could be an all-time great!",
                    "P.S. Screaming Sicilian is from Milwaukee, WI, just like me! Who knew!"
                 ]
+    },
+    "bellatoria-thin-supreme" : {
+        "pizza": "Bellatoria Ultra Thin Crust Ultimate Supreme",
+        "price": "$8.99 (Purchased on BOGO deal so $4.50 per pizza)",
+        "score": "9",
+        "review": ["I had never heard of Bellatoria before purchasing this pizza. I was looking for something new and noticed it was on a BOGO offer, so I figured, what the heck? Let’s give it a shot! I’m glad I did because this pizza was fantastic.",
+                   "The amount of toppings was great! Sometimes with supreme pizzas, the variety of toppings means each individual topping gets shortchanged. That was not the case here. There was plenty of everything to go around, both meats and veggies. While the meat certainly wasn't lacking, there were more veggies than meat, but I think that was a deliberate flavor decision that we'll get into later.",
+                   "While the branding calls this an \"ultra thin\" pizza, I've seen thinner frozen pizzas in my day. This was more like a flatbread pizza, which, mind you, is a great crust category. Seeing as the crust had just a little bit of volume to it, I cooked the pizza at 375 for just under 30 minutes, and it came out great.",
+                   "The first thing I noticed when taking it out of the oven was the amount of cheese. It had been hiding underneath all the toppings, like the pepperoni, while frozen, but it really revealed itself after cooking. I love a pizza with lots of cheese, so this is a win in my book. I will say, though, that with this much cheese, you'll want to give it a couple of extra minutes to fully set before cutting.",
+                   "The flavors of this pizza were outstanding! The first thing I noticed was the sausage chunks. They were slightly larger than your average frozen pizza, but the real star was their flavor. They had just the right amount of zest. It didn't overpower the other flavors, but you certainly knew it was there. The other big standout was the red onions. It's super common for frozen pizzas to use diced white onions that turn into practically nothing after cooking, but this pizza had long strands of red onion that carried so much more flavor.",
+                   "This was a wonderful pizza, and I'm so fortunate I picked it up during a BOGO deal. That means I get to enjoy this pizza again real soon!"
+                ]
     }
 }
