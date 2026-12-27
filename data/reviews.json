@@ -45,5 +45,17 @@
                    "The flavors of this pizza were outstanding! The first thing I noticed was the sausage chunks. They were slightly larger than your average frozen pizza, but the real star was their flavor. They had just the right amount of zest. It didn't overpower the other flavors, but you certainly knew it was there. The other big standout was the red onions. It's super common for frozen pizzas to use diced white onions that turn into practically nothing after cooking, but this pizza had long strands of red onion that carried so much more flavor.",
                    "This was a wonderful pizza, and I'm so fortunate I picked it up during a BOGO deal. That means I get to enjoy this pizza again real soon!"
                 ]
+    },
+    "connies-thin-pepperoni" : {
+        "pizza": "Connie's Classic Thin Crust Uncured Pepperoni",
+        "price": "$9.99 (sale price of $6.99)",
+        "score": "7",
+        "review": ["This pizza was purchased on a whim since it was on sale, and you know me, I can never pass up a sale on frozen pizza.",
+                   "Unpacking this pizza, there was nothing crazy going on. A good amount of pepperonis, which is a good sign since that was the only topping. It also had a decent amount of frozen cheese, which gave me hope that this would be a good pizza.",
+                   "The crust was thin, but not super thin, making me lower the temperature from the recommended 425 degrees to 400 degrees. This was a good decision, as the crust and cheese cooked in perfect unison.",
+                   "The star of this pizza was the crust. It was truly the perfect thickness and texture for me. A nice crunch when I took a bite, but it wasn't tearing up the roof of my mouth. The other star of the show was the added herbs on top of the pizza. They really brought in a lot more flavor to an usually one-dimensional, single-topping pepperoni pizza.",
+                   "Speaking of the pepperonis, they were fine. They weren't bad, but they also didn't amaze me. To be honest, the herbs really stole the show, and I didn't get much pepperoni taste at all. The cheese was there too, with good volume, but nothing to write home about.",
+                   "Overall, this was a solid frozen pizza. At its full price of $9.99, I would skip it. But on sale for $6.99? Not too bad. I would like to see it priced a little lower, though."
+                ]
     }
 }

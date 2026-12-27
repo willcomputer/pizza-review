@@ -9,12 +9,16 @@
             "key": "jacks-pepperoni"
         },
         {
-           "title": "Screaming Sicilian Mother of Meat",
+            "title": "Screaming Sicilian Mother of Meat",
             "key": "screaming-sicilian-mother-of-meat" 
         }, 
         {
-           "title": "Bellatoria Ultra Thin Crust Ultimate Supreme",
+            "title": "Bellatoria Ultra Thin Crust Ultimate Supreme",
             "key": "bellatoria-thin-supreme" 
+        },
+        {
+            "title": "Connie's Classic Thin Crust Uncured Pepperoni",
+            "key": "connies-thin-pepperoni" 
         }
     ]
 }
