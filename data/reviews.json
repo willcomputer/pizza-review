@@ -2,7 +2,7 @@
     "jacks-pepperoni-and-sausage": {
         "pizza": "Jack's Original Thin Sausage and Pepperoni",
         "price": "$3.99",
-        "score": "10",
+        "score": "Can I really score this pizza fairly?",
         "review": ["What can I really say about this pizza? I’ve been eating the Jack’s Thin Sausage and Pepperoni pizza for as far back as I can remember. I’d gamble that it was the first thing I learned to cook on my own. This pizza is like a childhood friend to me!", 
                    "Emotions aside, let’s get into this. Upon unwrapping it, it’s pretty underwhelming. Usually, all the sausages are grouped together in one or two spots. There might be five, maybe six pepperonis in total, and if you’re really unlucky, you’ll find a blank spot with no sauce.",
                    "Being a thin-crust pizza with not much going on up top, it cooks pretty quickly and evenly in my pizza oven. For me, once the cheese is golden, the crust has reached the perfect amount of crispiness.",
@@ -56,6 +56,18 @@
                    "The star of this pizza was the crust. It was truly the perfect thickness and texture for me. A nice crunch when I took a bite, but it wasn't tearing up the roof of my mouth. The other star of the show was the added herbs on top of the pizza. They really brought in a lot more flavor to an usually one-dimensional, single-topping pepperoni pizza.",
                    "Speaking of the pepperonis, they were fine. They weren't bad, but they also didn't amaze me. To be honest, the herbs really stole the show, and I didn't get much pepperoni taste at all. The cheese was there too, with good volume, but nothing to write home about.",
                    "Overall, this was a solid frozen pizza. At its full price of $9.99, I would skip it. But on sale for $6.99? Not too bad. I would like to see it priced a little lower, though."
+                ]
+    },
+    "california-kitchen-bbq-chicken" : {
+        "pizza": "California Pizza Kitchen BBQ Chicken Thin Crust",
+        "price": "$9.59 (Deal for 2 for $13)",
+        "score": "6",
+        "review": [ "There was a California Pizza Kitchen in the local mall where I grew up. My family and I drove past it hundreds of times, never going in, and I always wondered if the pizza was ever good. Well, today I am trying their frozen pizza selection.",
+                    "I was quite impressed when unpackaging this pizza. It looked loaded with premium frozen pizza toppings like purple onion and herbs, along with a good amount of chopped-up chicken. I had high hopes for this pizza.",
+                    "I cooked this pizza in my pizza oven, so I don’t have any temperature/cooking information to give. But this pizza was the perfect size and thickness for my pizza oven, so in the oven it went! And to nobody’s surprise, my beast of a pizza oven cooked the pizza perfectly.",
+                    "Despite the impressive visuals of the toppings, I was let down. The barbecue flavor from the sauce overpowered everything. Even on small bites (minimizing the amount of sauce) with lots of toppings, it was all barbecue. I believe this is commonplace with barbecue sauce pizzas, so I’m not surprised, but I was hopeful CPK had figured something out with their premium toppings to reach a more balanced flavor profile.",
+                    "The crust was fine on this pizza. Not bad, but it also didn’t do anything good. It was purely a vessel to transport barbecue flavor into my mouth.",
+                    "Luckily, I really like barbecue sauce, so this pizza was still pretty good for me! However, for the price tag, I would not buy this without a hefty sale. Even the deal I got ($6.50 per pizza) feels a little too expensive when there are better, more affordable options (Bellatoria)."
                 ]
     }
 }

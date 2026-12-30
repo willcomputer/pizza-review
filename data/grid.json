@@ -19,6 +19,11 @@
         {
             "title": "Connie's Classic Thin Crust Uncured Pepperoni",
             "key": "connies-thin-pepperoni" 
+        },
+        {
+            "title": "California Pizza Kitchen BBQ Chicken Thin Crust",
+            "key": "california-kitchen-bbq-chicken" 
         }
     ]
 }
+
